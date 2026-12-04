@@ -1,0 +1,90 @@
+# COMPANY KPI ANALYSIS
+
+## 1. Introduction
+
+For this project, I selected **Tata Consultancy Services (TCS)** as the public company.
+
+TCS is one of India's leading IT services companies. This project focuses on identifying five important Key Performance Indicators (KPIs) from the company's annual report and understanding how they are calculated.
+
+**Company Name:** Tata Consultancy Services Limited  
+**Industry:** Information Technology  
+**Report:** Annual Report  
+**Website:** https://www.tcs.com
+
+## 2. Five Key Performance Indicators (KPIs)
+
+### KPI 1: Revenue Growth
+
+**Meaning:** Measures the increase or decrease in company revenue compared to the previous year.
+
+**Formula:**
+
+Revenue Growth (%) = ((Current Year Revenue - Previous Year Revenue) / Previous Year Revenue) × 100
+
+**Purpose:** Helps understand the company's business growth.
+
+### KPI 2: Operating Profit Margin
+
+**Meaning:** Measures how much operating profit the company earns from its revenue.
+
+**Formula:**
+
+Operating Profit Margin (%) = (Operating Profit / Revenue) × 100
+
+**Purpose:** Shows the efficiency of the company's operations.
+
+### KPI 3: Net Profit Margin
+
+**Meaning:** Measures the percentage of revenue remaining as profit after all expenses and taxes.
+
+**Formula:**
+
+Net Profit Margin (%) = (Net Profit / Revenue) × 100
+
+**Purpose:** Helps evaluate the company's overall profitability.
+
+### KPI 4: Return on Equity (ROE)
+
+**Meaning:** Measures how effectively the company uses shareholders' equity to generate profit.
+
+**Formula:**
+
+ROE (%) = (Net Profit / Average Shareholders' Equity) × 100
+
+**Purpose:** Shows how efficiently the company generates returns for shareholders.
+
+### KPI 5: Earnings Per Share (EPS)
+
+**Meaning:** Measures the profit earned for each equity share.
+
+**Formula:**
+
+EPS = Profit Attributable to Equity Shareholders / Weighted Average Number of Equity Shares
+
+**Purpose:** Helps investors understand the company's profitability per share.
+
+## 3. Importance of KPIs
+
+1. KPIs help measure company performance.
+2. They help identify business growth and profitability.
+3. They support better business decisions.
+4. They help compare performance across financial years.
+5. They provide useful information to investors and stakeholders.
+
+## 4. Conclusion
+
+In this project, I identified five important financial KPIs for Tata Consultancy Services (TCS).
+
+These KPIs help measure revenue growth, operating efficiency, profitability, shareholder returns and earnings per share.
+
+Understanding these KPIs is useful for financial analysis and business performance evaluation.
+
+## 5. Reference
+
+Company: Tata Consultancy Services Limited
+
+Official Website: https://www.tcs.com
+
+Annual Reports: https://www.tcs.com/investor-relations
+
+**Note:** The formulas above explain how each KPI is calculated. Actual financial values should be extracted from the selected annual report before presenting this as a completed financial analysis.
